@@ -1,1 +1,1 @@
-# Neuralpy
+# AI Assistant
